@@ -1,4 +1,10 @@
-The main configuration you need to do for `enthuse` goes is the `enthuse-config.json` file.  An example is below.
+Below is the file structure you should have before you run `enthuse build`.  
+```
+|--main directory
+|----enthuse-config.json
+|----node_modules
+```
+The main configuration you need to do for `enthuse` goes in the `enthuse-config.json` file.  An example is below.
 
 ```javascript
 {
